@@ -2,7 +2,7 @@
 
 Open the extracted `index.html` in a modern browser. This is a static HTML, CSS and JavaScript site with no build step. Live forecasts require internet access. To use device location, serve the directory over HTTPS or localhost and allow location access when prompted.
 
-For local development, run `python3 -m http.server 3000` in this directory and visit http://localhost:3000/.
+This site available live on: https://imadityya.github.io/weather
 
 ## Features
 
