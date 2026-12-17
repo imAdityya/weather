@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Weatherly — Local weather and forecasts</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="example.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="sun" viewBox="0 0 48 48">
+      <g fill="#ffca42" stroke="#ee9314" stroke-width="2.6" stroke-linecap="round">
+        <circle cx="24" cy="24" r="11.5"/>
+        <path d="M24 3v4m0 34v4M3 24h4m34 0h4M9 9l3 3m24 24 3 3M9 39l3-3m24-24 3-3"/>
+      </g>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 48 48">
+      <path d="M31 5a19 19 0 1 0 12 26A19 19 0 0 1 31 5Z" fill="#a1b3fc" stroke="#6274be" stroke-width="2.3"/>
+      <path d="m35 10 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#ffbd3d"/>
+    </symbol>
+    <symbol id="cloud" viewBox="0 0 48 48">
+      <path d="M12 40a10 10 0 0 1-1-20 13 13 0 0 1 25 3c13-1 13 17 1 17Z" fill="#e8f5ff" stroke="#699dcc" stroke-width="2.5"/>
+      <path d="M5 31q1 7 9 7h22q6 0 7-6-4 3-12 3H15q-6 0-10-4" fill="#c3dff4"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+  </svg>
+  <header>
+    <div class="brand"><img src="images/logo.svg" width="46" height="46" alt="">Weatherly</div>
+    <form role="search" autocomplete="off">
+      <div class="search">
+        <button type="submit" aria-label="Search" title="Search"><svg viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.3"/><path d="m16 16 5 5"/></svg></button>
+        <input type="search" id="query" aria-label="Search for a city or PIN code" placeholder="Search city or PIN code" spellcheck="false" required maxlength="110">
+        <span class="rule"></span>
+        <button id="locate" type="button" aria-label="Use my current location" title="Use my current location"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.7"/><circle cx="12" cy="12" r="2.8"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></svg></button>
+      </div>
+      <div class="results" hidden></div>
+    </form>
+    <div class="settings">
+      <div class="units" role="group" aria-label="Temperature unit">
+        <button aria-pressed="true" data-unit="C" aria-label="Celsius">°C</button>
+        <button aria-pressed="false" data-unit="F" aria-label="Fahrenheit">°F</button>
+      </div>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false" title="Dark mode">
+        <svg viewBox="0 0 24 24"><path d="M20.9 13.5A9.1 9.1 0 0 1 10.5 3.1a9 9 0 1 0 10.4 10.4Z"/></svg>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <noscript>Please enable JavaScript to load the weather.</noscript>
+    <div id="message" role="alert" hidden></div>
+    <section class="hero" aria-label="Current weather">
+      <div class="art" aria-hidden="true">
+        <div class="orb"></div>
+        <div class="sky"></div>
+        <div class="land"></div>
+      </div>
+      <div class="current" aria-live="polite" aria-atomic="true">
+        <h1><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.9"/></svg><span id="city"></span></h1>
+        <p id="date"></p>
+        <div id="temp"></div>
+        <div class="summary">
+          <div id="condition"></div>
+          <span class="range"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#up"/></svg><span id="high"></span><svg class="reverse" viewBox="0 0 24 24" aria-hidden="true"><use href="#up"/></svg><span id="low"></span></span>
+        </div>
+      </div>
+      <span id="status" role="status">Updating…</span>
+    </section>
+    <section class="metrics" aria-label="Weather details">
+      <article>
+        <div class="badge coral"><svg viewBox="0 0 24 24"><path d="M14 14V5a3 3 0 0 0-6 0v9a5 5 0 1 0 6 0Z"/><path d="M11 9v9m6-12h2m-2 4h1"/><circle cx="11" cy="18" r="1.1" fill="currentColor"/></svg></div>
+        <div><h2>Feels like</h2><strong id="feels"></strong></div>
+      </article>
+      <article>
+        <div class="badge blue"><svg viewBox="0 0 24 24"><path d="M12 2C10 6 5 10 5 14a7 7 0 0 0 14 0c0-4-5-8-7-12Z"/><path d="M8.5 14a3.5 3.5 0 0 0 3.5 3.5"/></svg></div>
+        <div><h2>Humidity</h2><strong id="humidity"></strong></div>
+      </article>
+      <article>
+        <div class="badge purple"><svg viewBox="0 0 24 24"><path d="M2 8h9a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M4 16h10a3 3 0 1 1-3 3"/></svg></div>
+        <div><h2>Wind speed</h2><strong id="wind"></strong><span class="suffix"> km/h</span></div>
+      </article>
+      <article title="US Air Quality Index">
+        <div class="badge green"><svg viewBox="0 0 24 24"><path d="M6 18C0 6 14 6 21 3c1 16-7 19-15 15ZM3 21l12-11"/></svg></div>
+        <div><h2>Air quality</h2><div class="quality"><strong id="aqi"></strong><small id="rating"></small></div></div>
+      </article>
+    </section>
+    <div class="panels">
+      <section class="panel hours">
+        <div class="heading">
+          <h2><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Hourly forecast</h2>
+          <div class="arrows">
+            <button id="back" aria-label="Earlier hours"><svg class="reverse" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+            <button id="next" aria-label="Later hours"><svg viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <ol id="hourly" tabindex="0" aria-label="Next 24 hours"></ol>
+      </section>
+      <section class="panel daylight">
+        <h2><svg viewBox="0 0 24 24"><path d="M1 19h22M4 22h16M6 19a6 6 0 0 1 12 0M12 9V2m-3 3 3-3 3 3M3 10l2 2m14 0 2-2M1 15l2 .5m18 0 2-.5"/></svg>Sunrise &amp; sunset</h2>
+        <svg class="chart" viewBox="0 0 320 96" aria-hidden="true">
+          <defs><linearGradient id="glow" x2="0" y2="1"><stop stop-color="#ffd865" stop-opacity=".52"/><stop offset="1" stop-color="#ffe695" stop-opacity=".08"/></linearGradient></defs>
+          <path id="arc" d="M40 83Q160 -44 280 83" fill="url(#glow)" stroke="#eda943" stroke-dasharray="5 6" stroke-width="2.1"/>
+          <path d="M8 83H312" stroke="currentColor" opacity=".24"/>
+          <circle cx="40" cy="83" r="4" fill="#ffb136"/><circle cx="280" cy="83" r="4" fill="#fa8c42"/>
+          <use id="marker" href="#sun" width="36" height="36"/>
+        </svg>
+        <div class="times"><div>Sunrise<strong id="rise"></strong></div><div>Sunset<strong id="set"></strong></div></div>
+      </section>
+    </div>
+    <section class="panel week">
+      <h2><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>7-day forecast</h2>
+      <ol id="daily"></ol>
+    </section>
+  </main>
+  <footer>Weather and CAMS air quality via <a href="https://open-meteo.com/">Open-Meteo</a> · PIN codes by <a href="https://www.geonames.org/">GeoNames</a> · <span id="source"></span> <button id="refresh">Refresh</button></footer>
+</body>
+</html>
