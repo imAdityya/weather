@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 360" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#74afbc"/><stop offset="1" stop-color="#b0d8c3"/>
+    </linearGradient>
+    <linearGradient id="grass" x2=".26" y2="1">
+      <stop stop-color="#c4db70"/><stop offset="1" stop-color="#77b96d"/>
+    </linearGradient>
+    <linearGradient id="meadow" x2=".95" y2=".3">
+      <stop stop-color="#80bf72"/><stop offset=".65" stop-color="#abd963"/><stop offset="1" stop-color="#d7df64"/>
+    </linearGradient>
+    <linearGradient id="bank" x2=".2" y2="1">
+      <stop stop-color="#72b356"/><stop offset="1" stop-color="#329060"/>
+    </linearGradient>
+    <g id="fir">
+      <path d="M0 0 1-19 4-18 3-23 7-22 1-36 4-34 2-44 5-42 0-59-5-41-2-43-6-31-4-32-9-20-5-21-7-14-1-17-1 0Z" fill="currentColor"/>
+      <path d="M0-56-5-41-2-43-6-31-4-32-9-20-5-21-7-14 0-21-3-22 1-33-2-32 1-45-1-44Z" fill="#94d076" opacity=".28"/>
+    </g>
+    <g id="grove">
+      <use xlink:href="#fir" transform="translate(-14) scale(.67 .57)"/>
+      <use xlink:href="#fir" transform="translate(-9) scale(.53 .74)"/>
+      <use xlink:href="#fir" transform="translate(-4) scale(.46 .47)"/>
+      <use xlink:href="#fir" transform="translate(1) scale(.7 .92)"/>
+      <use xlink:href="#fir" transform="translate(8) scale(.53 .67)"/>
+      <use xlink:href="#fir" transform="translate(13) scale(.5 .48)"/>
+      <use xlink:href="#fir" transform="translate(19) scale(.68 .81)"/>
+    </g>
+    <g id="forest">
+      <use xlink:href="#grove" transform="translate(0) scale(.7)"/>
+      <use xlink:href="#grove" transform="translate(25 3) scale(.85)"/>
+      <use xlink:href="#grove" transform="translate(51 4) scale(.7)"/>
+      <use xlink:href="#grove" transform="translate(75 9) scale(.6)"/>
+      <use xlink:href="#grove" transform="translate(98 11) scale(.78)"/>
+      <use xlink:href="#grove" transform="translate(120 12) scale(.52)"/>
+      <use xlink:href="#grove" transform="translate(140 13) scale(.6)"/>
+    </g>
+    <g id="poplar">
+      <path d="M-1 0v-24h3V0" fill="#68472e"/>
+      <path d="M0-106C-7-96-8-73-11-63c-3 8-7 41 6 46C17-10 14-51 10-67 8-84 4-103 0-106" fill="currentColor"/>
+      <path d="M-1-102C-7-92-7-72-11-63c-4 13-5 39 3 43l1-19 3 10 1-29 3 10-2-26Z" fill="#b5d954" opacity=".32"/>
+    </g>
+    <g id="shrub">
+      <path fill="currentColor" d="M0 0q-2-13 9-12 1-14 13-11 9-12 20-3 9-2 10 9 7-4 12 3 8-1 10 14Z"/>
+      <path fill="#f3f795" opacity=".25" d="M0 0q-2-13 9-12 1-14 13-11 9-12 20-3-10-3-14 6-13-2-11 8Q6-14 0 0Z"/>
+    </g>
+    <g id="flowers">
+      <path d="m0 0-3-12M7-5l-1-14M10-3l6-8" stroke="#45854c" stroke-width="1.4"/>
+      <path fill="currentColor" d="M-3-10q-7-4-3-5l2 1c2-5 5-2 3 1 5-2 2 3-2 3M6-17q-7-5-3-5l2 1c2-5 5-2 3 1 5-2 2 3-2 3M16-10q-6-4-2-5l1 1c4-4 3 0 3 1 4 0 2 3-2 3"/>
+    </g>
+    <g id="tuft" fill="currentColor">
+      <path d="m0 0-5-9 6 5 1-10 3 10 7-6-4 9zm18-3-2-6 5 4 4-5-2 7z"/>
+    </g>
+  </defs>
+  <!-- Distant peaks in afternoon haze -->
+  <path fill="#acd3cd" d="M0 297Q120 279 208 312L325 296l92-18 44-18 40 5 40-12 48-24 21 1 18-4 29 7 60-25 21-3 57-29 23 3 21-5 27 11 24 2 13-2 43-12 59 17 93-36 102 14v176H0Z"/>
+  <path fill="#d2e6cf" d="m561 244 28-15 21 1 18-4 34 10-35-5-10 4-17-2zm167-32 67-36 23 3 21-5 36 15-38-8-13 9-14-5-34 14 15-13Z"/>
+  <path fill="url(#ridge)" d="M351 312q38-21 82-27l23-7 40-6 42-14 44 2 28-11 84-20 44-19 34-8 29 4 48 13 75-17 66-32 22-2 13-6 29-1 23-14 32-10 23-16 32 12 36-3v188Z"/>
+  <path fill="#5597a1" d="M631 262q62-14 109-15l45-11 36-5 78-26 32-1 23-12 32 3 18-2 42-23 20-2 44-17 72-30 18-5v179Z"/>
+  <path fill="#90c9ba" d="M649 260q81-14 139-23l31-4 79-28 32-1 24-12 35 4-38 7-14 9-39 2-55 24-44 2Z"/>
+  <path fill="#71b4a3" d="M348 306q92-11 169-33t161-19q58-8 97-23l31-8 30-1 55-8 46 1 99-28 64 10 100-21v154H320Z"/>
+  <g color="#53978a">
+    <use xlink:href="#forest" transform="translate(949 233) scale(-.92 .47)"/>
+    <use xlink:href="#forest" transform="translate(815 242) scale(-.86 .31)"/>
+    <use xlink:href="#forest" transform="translate(1160 188) scale(-1.15 .53) rotate(-9)"/>
+    <use xlink:href="#forest" transform="translate(413 302) scale(.96 .39) rotate(-29)"/>
+  </g>
+  <path fill="#519a85" d="M372 305q154-41 243-32 121-32 203-38 119 1 168-20 111-46 214-53v165Z"/>
+  <path fill="#8fc58a" d="M202 329q120-21 202-30c157-36 222 1 379-47 85-25 228-9 417-69v147Z"/>
+  <path fill="#4b9a75" d="M0 303q70 5 122 20 187-6 277-14 78-5 176-29 55-16 171-12 99-5 161-34l120-4 173-46v145H0Z"/>
+  <g color="#2c7c68">
+    <use xlink:href="#forest" transform="translate(650 284) scale(.89 .51)"/>
+    <use xlink:href="#forest" transform="translate(799 283) scale(.95 .68) rotate(-12)"/>
+    <use xlink:href="#forest" transform="translate(1203 202) scale(-1.4 .93) rotate(12)"/>
+  </g>
+  <path fill="#377d63" d="M619 299q31-24 81-24l112 2q85-14 113-26l125-19 150-51v134Z"/>
+  <path fill="url(#grass)" d="M0 286q121 18 226 35c181 17 281-65 463-49q135 11 262 57v31H0Z"/>
+  <path fill="#70b96b" d="M75 325c231 41 378-55 576-42q115 6 176 30l-16 47H75Z"/>
+  <path fill="#58ab6c" d="M0 303c204 45 292 6 443 0q203-15 358 40l-20 17H0Z"/>
+  <g color="#25664f">
+    <use xlink:href="#grove" transform="translate(1119 234) scale(1.23 1.6)"/>
+    <use xlink:href="#grove" transform="translate(1170 229) scale(1.7 2.3)"/>
+    <use xlink:href="#fir" transform="translate(1200 216) scale(2.3 2.45)"/>
+    <use xlink:href="#grove" transform="translate(1084 237) scale(.8 1.22)"/>
+    <use xlink:href="#grove" transform="translate(1052 241) scale(.97 .9)"/>
+    <use xlink:href="#grove" transform="translate(918 261) scale(.88 .86)"/>
+  </g>
+  <path fill="#6fa84d" d="M675 307c159-20 292-101 525-111v144Z"/>
+  <path fill="url(#meadow)" d="M380 360c241-50 356-79 474-96q163-37 346-57v153Z"/>
+  <path fill="#ebec79" opacity=".55" d="M580 328q206-56 421-89l-84 24-91 12Q730 301 580 328"/>
+  <g color="#2a7051">
+    <use xlink:href="#poplar" transform="translate(929 257) scale(.85 .86)"/>
+    <use xlink:href="#poplar" transform="translate(911 260) scale(.66 .62)"/>
+    <use xlink:href="#poplar" transform="translate(1056 243) scale(.8 .8)"/>
+    <use xlink:href="#poplar" transform="translate(1073 244) scale(.69 1.04)"/>
+  </g>
+  <!-- Small farm on the ridge -->
+  <g transform="translate(942 190) rotate(-3)">
+    <path fill="#6b9e3e" d="M-19 67 47 54l66 1 29 4Z"/>
+    <path fill="#e9b471" d="M40 27h60v34H40Z"/>
+    <path fill="#fff5cc" d="M0 60V29L21 3l23 26v33Z"/>
+    <path fill="#a04121" d="M3 36 0 29 20 0l25 30 55-1v6l-57 2-22-29Z"/>
+    <path fill="#e96833" d="m20 0 57 2 30 29-63 1Z"/>
+    <path fill="#ff9e50" d="m-5 32 24-33 59 2 3 3-59-2-23 31Z"/>
+    <path fill="#91462c" d="M62 10V-8h9v23Z"/>
+    <path fill="#ffdf9c" d="M59-7h5v19l-5-5Z"/>
+    <path fill="#71392a" d="M57-10h15v4H57Z"/>
+    <path fill="#633225" d="M16 61V43q5-6 11 0v18Z"/>
+    <path fill="#344f45" d="M17 23h8v9h-8zM5 41h6v9H5zm27 0h6v9h-6zm22 0h7v10h-7zm17 0h7v10h-7zm17 0h7v10h-7z"/>
+    <path stroke="#ffdfa0" d="M21 23v9m-4-4h8m32 13v10m17-10v10m17-10v10"/>
+  </g>
+  <g color="#3b8846">
+    <use xlink:href="#shrub" transform="translate(880 262) scale(.93 .5)"/>
+    <use xlink:href="#shrub" transform="translate(1020 250) scale(1.2 .54)"/>
+    <use xlink:href="#shrub" transform="translate(1080 247) scale(1.4 .72)"/>
+  </g>
+  <path fill="#ffe59d" d="M966 250c-17 17-177 20-124 32 60 13 174 7 138 32-24 17-147 35-166 46H663c75-26 233-37 269-52 31-13-99-11-119-25s124-19 148-33Z"/>
+  <path fill="#f2c77c" d="M966 250c-17 17-177 20-124 32 60 13 174 7 138 32-24 17-147 35-166 46h-28c44-17 177-36 187-53 7-14-117-14-145-24-35-13 114-18 138-33"/>
+  <path fill="#8cc34e" d="M369 360q172-32 389-53l-44 15 110 3-164 35Z"/>
+  <path fill="url(#bank)" d="M0 308q160-14 383 22 163 13 343 30H0ZM871 360q200-71 329-96v96Z"/>
+  <path fill="#4b984c" d="M1200 236q-55 33-158 53l98 7 60-23Z"/>
+  <g stroke="#835634" stroke-width="3.5">
+    <path d="m989 314 211-54m-209 44 209-56"/>
+    <path stroke-width="5" d="m994 296 2 28m26-36 2 27m27-36 3 29m30-38 2 29m31-38 2 31m32-42 3 33m33-44 2 37"/>
+  </g>
+  <g color="#23714e">
+    <use xlink:href="#shrub" transform="translate(-27 346) scale(1.7 1.5)"/>
+    <use xlink:href="#shrub" transform="translate(73 358) scale(1.3 1.1)"/>
+    <use xlink:href="#shrub" transform="translate(147 365) scale(1.6 .72)"/>
+    <use xlink:href="#shrub" transform="translate(1023 368) scale(2 1.25)"/>
+    <use xlink:href="#shrub" transform="translate(1096 342) scale(1.6 1.48)"/>
+    <use xlink:href="#shrub" transform="translate(1140 315) scale(1.6 1.48)"/>
+  </g>
+  <path fill="#155f4b" d="M0 318q12-3 19 9 15-1 18 9 13-2 20 7 23-10 38 6 12-4 27 11H0Zm1200-20q-19-4-24 12-15-1-22 18-15-7-25 10-14-3-23 11-17-4-29 11h123Z"/>
+  <g color="#529d4e">
+    <use xlink:href="#tuft" x="611" y="330"/><use xlink:href="#tuft" x="646" y="339"/>
+    <use xlink:href="#tuft" x="1016" y="280"/><use xlink:href="#tuft" x="885" y="314"/>
+    <use xlink:href="#tuft" x="734" y="297"/><use xlink:href="#tuft" x="665" y="311"/>
+    <use xlink:href="#tuft" x="528" y="319"/><use xlink:href="#tuft" x="592" y="301"/>
+  </g>
+  <g color="#a2cc51">
+    <use xlink:href="#tuft" x="470" y="351"/><use xlink:href="#tuft" x="390" y="344"/>
+    <use xlink:href="#tuft" x="343" y="359"/><use xlink:href="#tuft" x="256" y="348"/>
+    <use xlink:href="#tuft" x="955" y="349"/><use xlink:href="#tuft" x="987" y="361"/>
+    <use xlink:href="#tuft" x="1049" y="334"/><use xlink:href="#tuft" x="1129" y="354"/>
+    <use xlink:href="#tuft" x="1174" y="332"/><use xlink:href="#tuft" x="181" y="362"/>
+  </g>
+  <g color="#ffce42">
+    <use xlink:href="#flowers" x="100" y="357"/><use xlink:href="#flowers" x="306" y="359"/>
+    <use xlink:href="#flowers" x="1124" y="349"/><use xlink:href="#flowers" x="1017" y="359"/>
+    <use xlink:href="#flowers" x="1173" y="328"/><use xlink:href="#flowers" x="19" y="342"/>
+  </g>
+  <g color="#ffffdc">
+    <use xlink:href="#flowers" x="51" y="358"/><use xlink:href="#flowers" x="135" y="349"/>
+    <use xlink:href="#flowers" x="273" y="350"/><use xlink:href="#flowers" x="418" y="361"/>
+    <use xlink:href="#flowers" x="969" y="355"/><use xlink:href="#flowers" x="1064" y="349"/>
+    <use xlink:href="#flowers" x="1143" y="328"/><use xlink:href="#flowers" x="1187" y="351"/>
+  </g>
+</svg>
